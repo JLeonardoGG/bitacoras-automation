@@ -1,0 +1,14 @@
+.DS_Store
+__pycache__/
+*.pyc
+*.log
+*.zip
+*.app/
+
+BITACORAS CRUDAS/
+BITACORAS CORREGIDAS/
+DT SEMANAL/
+
+historial_bitacoras.json
+reglas_bitacora.json
+launchd/
